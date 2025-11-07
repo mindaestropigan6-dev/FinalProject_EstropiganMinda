@@ -1,0 +1,104 @@
+.landing-container {
+  height: 100vh;
+  width: 100%;
+  background-color: #f3e8ff; /* fallback soft purple */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-blend-mode: overlay;
+  position: relative;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Purple overlay */
+.overlay {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  padding: 2rem 5%;
+  background-color: rgba(47, 19, 87, 0.6); /* Dark purple tint */
+  color: white;
+  backdrop-filter: blur(3px);
+}
+
+.left-section,
+.right-section {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.left-section {
+  flex: 1;
+  max-width: 35%;
+  margin-right: 2rem;
+}
+
+.right-section {
+  flex: 1.5;
+  max-width: 55%;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  margin: 1rem 0;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+.get-started {
+  background-color: #b39ddb;
+  border: none;
+  padding: 12px 26px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2e004f;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.get-started:hover {
+  background-color: #9f84d4;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .overlay {
+    flex-direction: column;
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .left-section,
+  .right-section {
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+  }
+}

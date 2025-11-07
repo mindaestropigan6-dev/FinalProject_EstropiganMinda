@@ -1,0 +1,161 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.3s ease;
+}
+
+.popup-title {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.popup-total {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.popup-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.popup-table th,
+.popup-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.close-btn {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  float: right;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.3s ease;
+  color: black; /* Ensure all text inside popup is black */
+}
+
+.popup-title {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.popup-total {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.popup-table {
+  width: 100%;
+  height: auto;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  color: black;
+}
+
+.popup-table th,
+.popup-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+  color: black;
+}
+
+.close-btn {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  float: right;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.close-btn {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  float: right;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.close-btn:hover {
+  background-color: #002244;
+}
+
+.popup-title {
+  text-align: center;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  color: black;
+}
+
+.popup-total {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 16px;
+}
+
+.popup-table th,
+.popup-table td {
+  padding: 8px;
+  font-size: 14px;
+}

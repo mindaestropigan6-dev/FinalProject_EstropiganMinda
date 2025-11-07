@@ -1,0 +1,139 @@
+.meal-container {
+  padding: 2rem;
+  background-color: #f8f5ff;
+  font-family: 'Segoe UI', sans-serif;
+  animation: fadeIn 0.8s ease;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #4b0082;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+.people-select {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.people-select label {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #2e004f;
+}
+
+.people-select select {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: white;
+  color: #2e004f;
+  transition: border 0.3s ease;
+}
+
+.people-select select:focus {
+  outline: none;
+  border: 2px solid #b39ddb;
+}
+
+.meal-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.meal-item {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(128, 90, 213, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 180px;
+  text-align: center;
+}
+
+.meal-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(98, 0, 238, 0.25);
+}
+
+.meal-item input[type="checkbox"] {
+  margin-bottom: 0.5rem;
+  transform: scale(1.3);
+  accent-color: #9575cd;
+  cursor: pointer;
+}
+
+.meal-item label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #2e004f;
+  cursor: pointer;
+}
+
+.price {
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  color: #5e35b1;
+  font-weight: bold;
+}
+
+.total-cost {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4b0082;
+  background-color: #ede7f6;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.people-select input[type="number"] {
+  width: 100px;
+  padding: 0.4rem 0.6rem;
+  font-size: 1rem;
+  border: 1px solid #999;
+  border-radius: 6px;
+  outline: none;
+  background-color: white;
+  color: #333;
+  appearance: auto; /* ensures arrows show in most browsers */
+}
+
+/* Prevent any hover/focus styles */
+.people-select input[type="number"]:hover,
+.people-select input[type="number"]:focus {
+  border-color: #999;
+  box-shadow: none;
+}
+
+/* Always show arrows on input (mostly for Firefox) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+  pointer-events: auto;
+}
